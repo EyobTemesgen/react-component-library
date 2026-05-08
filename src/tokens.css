@@ -1,0 +1,39 @@
+:root {
+  /* Colours */
+  --ui-indigo:    #4f46e5;
+  --ui-indigo-lt: #e0e7ff;
+  --ui-indigo-dk: #3730a3;
+  --ui-green:     #16a34a;
+  --ui-green-lt:  #dcfce7;
+  --ui-red:       #dc2626;
+  --ui-red-lt:    #fee2e2;
+  --ui-amber:     #d97706;
+  --ui-amber-lt:  #fef3c7;
+  --ui-gray-50:   #f9fafb;
+  --ui-gray-100:  #f3f4f6;
+  --ui-gray-200:  #e5e7eb;
+  --ui-gray-400:  #9ca3af;
+  --ui-gray-600:  #4b5563;
+  --ui-gray-900:  #111827;
+
+  /* Typography */
+  --ui-font: -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif;
+  --ui-text-sm: 13px;
+  --ui-text-md: 14px;
+  --ui-text-lg: 16px;
+
+  /* Spacing */
+  --ui-radius-sm: 6px;
+  --ui-radius-md: 8px;
+  --ui-radius-lg: 12px;
+  --ui-radius-full: 999px;
+
+  /* Shadows */
+  --ui-shadow-sm: 0 1px 3px rgba(0,0,0,.08);
+  --ui-shadow-md: 0 4px 12px rgba(0,0,0,.1);
+
+  /* Transitions */
+  --ui-transition: 0.15s ease;
+}
+
+*, *::before, *::after { box-sizing: border-box; }
